@@ -1,0 +1,7 @@
+file_name,description
+schedules_clean.csv,Main timetable data extracted from the PDF. Use this for schedule search and venue status.
+venues.csv,Unique venues extracted from the timetable. Capacity and map columns can be completed later.
+courses.csv,"Unique course codes with faculty, department, and program context. Course names are blank."
+venue_status_index.csv,Simplified lookup file for checking venue status by day and time.
+cancellations_template.csv,"Template for cancelled classes. In the HTML prototype, cancellations can be saved in localStorage."
+unparsed_lines.csv,Possible timetable lines that could not be parsed. Review this to confirm nothing important was missed.

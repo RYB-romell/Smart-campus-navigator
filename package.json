@@ -1,0 +1,12 @@
+{
+  "name": "ub-smart-campus-navigator",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Full-stack UB Smart Campus Navigator workspace.",
+  "scripts": {
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "build:frontend": "npm run build --prefix frontend",
+    "start:backend": "npm start --prefix backend"
+  }
+}

@@ -1,0 +1,2 @@
+cancellation_id,schedule_id,course_code,venue_name,day,start_time,end_time,reason,cancelled_by,cancelled_at,status
+,,,,,,,,,,cancelled
