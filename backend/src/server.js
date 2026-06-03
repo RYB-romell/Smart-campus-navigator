@@ -14,7 +14,7 @@ import { errorHandler } from "./middleware/errorHandler.js";
 dotenv.config();
 
 const app = express();
-const port = process.env.PORT || 4000;
+const PORT = process.env.PORT || 4000;
 
 app.use(cors({ origin: process.env.CLIENT_URL || "http://localhost:5173", credentials: true }));
 app.use(express.json());
@@ -38,6 +38,6 @@ app.use((req, res) => {
 
 app.use(errorHandler);
 
-app.listen(port, () => {
-  console.log(`UB Navigator API running on http://localhost:${port}`);
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`UB Navigator API running on port ${PORT}`);
 });
